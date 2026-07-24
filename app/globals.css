@@ -1,0 +1,33 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  background-color: #fbf8f1;
+  background-image:
+    linear-gradient(rgba(43,58,50,0.04) 1px, transparent 1px);
+  background-size: 100% 32px;
+  color: #26302a;
+}
+
+.chalk-title {
+  text-shadow: 2px 2px 0 rgba(0,0,0,0.15);
+}
+
+/* 便條紙微旋轉,作為簽名式的視覺元素 */
+.tilt-1 { transform: rotate(-1.2deg); }
+.tilt-2 { transform: rotate(1deg); }
+.tilt-3 { transform: rotate(-0.6deg); }
+
+.pin-dot::before {
+  content: "";
+  position: absolute;
+  top: -8px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 14px;
+  height: 14px;
+  border-radius: 9999px;
+  background: #d96c4c;
+  box-shadow: 0 3px 4px rgba(0,0,0,0.25);
+}
